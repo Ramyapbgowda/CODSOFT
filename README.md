@@ -18,4 +18,4 @@ This repository contains the Java projects I completed during my CodSoft Java In
 - Object-Oriented Programming (OOP)
 
 ## Author
-Ramya P B
+P B Ramya
